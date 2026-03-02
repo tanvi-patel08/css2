@@ -1,0 +1,176 @@
+body {
+  margin: 0;
+  padding: 40px;
+  font-family: "Georgia", serif;
+  background: linear-gradient(to bottom, #1c1c1c, #2f2f2f);
+  color: #e6e6e6;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+h1 {
+  font-size: 42px;
+  letter-spacing: 3px;
+}
+
+.subtitle {
+  font-style: italic;
+  color: #bbb;
+}
+
+section {
+  margin-bottom: 50px;
+}
+
+/* 1 */
+.box1 {
+  width: 300px;
+  height: 150px;
+  margin: 20px;
+  padding: 15px;
+  background-color: #3b3b3b;
+  border: 2px solid #888;
+}
+
+/* 2 */
+.boxA {
+  background-color: #4a2c2a;
+  margin: 20px 40px;
+  padding: 10px;
+}
+
+.boxB {
+  background-color: #2e3b2c;
+  margin: 20px 40px 10px 5px;
+  padding: 10px;
+}
+
+/* 3 */
+.lrPadding {
+  padding: 0 25px;
+  background-color: #333;
+}
+
+/* 4 */
+.div1, .div2, .div3 {
+  background-color: #444;
+  margin-bottom: 30px;
+  padding: 10px;
+}
+
+/* 5 */
+.btn {
+  padding: 10px;
+  background-color: #555;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  padding: 20px;
+  background-color: #777;
+}
+
+/* 6 */
+.outlineBox {
+  width: 200px;
+  height: 100px;
+  outline: 3px solid crimson;
+  padding: 10px;
+  background-color: #2c2c2c;
+}
+
+/* 7 */
+input {
+  padding: 10px;
+  background-color: #333;
+  border: 1px solid #666;
+  color: white;
+}
+
+input:focus {
+  outline: 2px solid #4da6ff;
+}
+
+/* 8 */
+.normalUnderline {
+  text-decoration: underline;
+}
+
+.wavyUnderline {
+  text-decoration-line: underline;
+  text-decoration-color: crimson;
+  text-decoration-style: wavy;
+}
+
+/* 9 */
+.noUnderline {
+  text-decoration: none;
+  color: #caa;
+}
+
+/* 10 */
+.upper { text-transform: uppercase; }
+.lower { text-transform: lowercase; }
+.cap { text-transform: capitalize; }
+.none { text-transform: none; }
+
+/* 11 */
+.card {
+  width: 200px;
+  padding: 15px;
+  margin: 25px;
+  background-color: #3a3a3a;
+  display: inline-block;
+  border: 1px solid #666;
+}
+
+/* 12 */
+.centerBox {
+  width: 300px;
+  margin: auto;
+  background-color: #444;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 13 */
+.testBox {
+  padding: 20px;
+  outline: 4px dashed darkgreen;
+  margin-top: 20px;
+  background-color: #2b2b2b;
+}
+
+/* 14 */
+nav a {
+  padding: 10px 20px;
+  text-decoration: none;
+  display: inline-block;
+  background-color: #444;
+  margin-right: 5px;
+  color: #ddd;
+  transition: background 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #666;
+}
+
+/* 15 */
+.strikeUpper {
+  text-decoration: line-through;
+  text-transform: uppercase;
+  color: #aaa;
+}
+
+footer {
+  text-align: center;
+  margin-top: 60px;
+  color: #888;
+}
